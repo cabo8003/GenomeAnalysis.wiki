@@ -42,7 +42,7 @@ I will be starting with the genome assembly as it has the longest estimated time
 ### Genome Assembly
 The samples used for the genomic analysis are DNA sequences from the fruit stalk of the Musang King cultivar of *D.zibethinus*. 
 ### Transcriptome Assembly
-The samples used for the transcriptome analysis are RNA sequences from the stem, root and leaf of the Musang King cultivar of *D.zibethinus*.
+The samples used for the transcriptome analysis are RNA sequences from the stem, root and leaf of the Monthong and Puang Manee cultivar of *D.zibethinus*.
 ## Data
 
 
