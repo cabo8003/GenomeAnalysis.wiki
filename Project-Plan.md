@@ -5,7 +5,7 @@ My aim with the project is to get proficient with handling, in our case large, b
 
 ## Analyses to perform
 
-###  DNA-seq data
+###  Genome Assembly
 |Analysis|Type|Software|Input format|Output format|Running time *(hr:min:sec)*|Cores|
 |---|---|---|---|---|---|---|
 |DNA assembly|PacBio|Canu|Fasta & FastQ|Fasta & FastQ|17:00:00|4|
@@ -13,22 +13,36 @@ My aim with the project is to get proficient with handling, in our case large, b
 |DNA assembly|Assembly improvement|Pilon|Fasta & BAM|Fasta|00:30:00|2|
 |Assembly evaluation|Fasta sequences|Quast|Fasta|txt|00:15:00|1|
 
-###  RNA-seq data
+###  Transcriptome Assembly
 |Analysis|Type|Software|Input format|Output format|Running time *(hr:min:sec)*|Cores|
 |---|---|---|---|---|---|---|
-|Reads Quality Control|Illumina|FastQC|BAM, SAM or FastQ|HTML|00:15:00|?|
+|Reads Quality Control|Illumina|FastQC|BAM, SAM or FastQ|HTML|00:15:00|-|
 |Reads preprocessing|Illumina|Trimmomatic|FastQ|FastQ|00:15:00|2|
 |Alignment/Mapping|Eukaryotic RNA|STAR|Fasta or FastQ|SAM|00:15:00|8|
 |RNA assembly|Illumina RNA|Trinity|Fasta or FastQ|FastQ|5:30:00|4|
 
-###  RNA/DNA-seq
+###  Annotation
 |Analysis|Type|Software|Input format|Output format|Running time *(hr:min:sec)*|Cores|
 |---|---|---|---|---|---|---|
-|Reads Quality Control|Illumina|FastQC|BAM, SAM or FastQ|HTML|00:15:00|?|
+|Annotation|Eukaryotes|BRAKER|Fasta|GTF, GFF3 & Fasta|-|-|
+
+### Differential Expression
+|Analysis|Type|Software|Input format|Output format|Running time *(hr:min:sec)*|Cores|
+|---|---|---|---|---|---|---|
+|Differential Expression|Count features|HTseq|SAM|Table|00:00:05|1|
+|Differential Expression|Comparison|Deseq2|Matrix of integer values|Count table|-|-|
 
 
 ## Time frame 
+I will be following the deadlines available in our student manual.
 
+I will be starting with the genome assembly as it has the longest estimated time. After I have evaluated the assembly, I will start with the transcriptome assembly. When both assemblies are controlled/evaluated, I will start with the annotation. Since the student manual is missing an estimated time for running BRAKER, I will guess that it will take around 1 hour to complete (based on the estimated time for the other annotation softwares). Then I will move on to the differential expression analyses (HTseq and Deseq2). 
+
+## Samples
+### Genome Assembly
+The samples used for the genomic analysis are DNA sequences from the fruit stalk of the Musang King cultivar of *D.zibethinus*. 
+### Transcriptome Assembly
+The samples used for the transcriptome analysis are RNA sequences from the stem, root and leaf of the Musang King cultivar of *D.zibethinus*.
 ## Data
 
 
