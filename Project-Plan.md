@@ -44,7 +44,11 @@ The samples used for the genomic analysis are DNA sequences from the fruit stalk
 ### Transcriptome Assembly
 The samples used for the transcriptome analysis are RNA sequences from the stem, root and leaf of the Monthong and Puang Manee cultivar of *D.zibethinus*.
 ## Data
-
-
+### Genomic Data
+DNA-seq - Illumina reads
+DNA-seq - PacBio reads
+### Transcriptomic Data
+RNA-seq - Illumina reads (untrimmed)
+RNA-seq - Illumina reads (trimmed)
 
 
