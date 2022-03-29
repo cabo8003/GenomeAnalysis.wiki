@@ -1,4 +1,4 @@
-# Project Plan Paper 4 - [The draft genome of tropical fruit durian (Durio zibethinus)](https://www.nature.com/articles/ng.3972)
+# Project Plan Paper 4 - [The draft genome of tropical fruit durian (Durio zibethinus) Teh *et al.* 2017](https://www.nature.com/articles/ng.3972)
 
 ## Aim of the project & Questions to answer 
 My aim with the project is to get proficient with handling, in our case large, biological data and get familiar with some common analyzes and when to use them. My aims regarding the outcome of this project is to generate a draft genome assembly of the durian fruit and to examine differentially expressed genes of the durian fruit, related to some of its characteristic. 
