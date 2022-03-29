@@ -4,6 +4,7 @@
 My aim with the project is to get proficient with handling, in our case large, biological data and get familiar with some common analyzes and when to use them. My aims regarding the outcome of this project is to generate a draft genome assembly of the durian fruit and to examine differentially expressed genes of the durian fruit, related to some of its characteristic. 
 
 ## Analyses to perform
+These are the main analyses I will perform, as for now, during this project. Information about analysis, type and software is based on *Appendix 1: software list*, from the student manual. Input and output formats is information gathered from the different softwares help pages and manuals. Running time and number of cores is based on *Appendix II: Estimated running time for analyses*. These times are estimates and should therefore be taken with a grain of salt. Some analyses, e.g. *BRAKER*, is missing this information, and is therefore marked as missing in the table. 
 
 ### Genome Assembly
 |Analysis|Type|Software|Input format|Output format|Running time *(hr:min:sec)*|Cores|
@@ -35,6 +36,11 @@ My aim with the project is to get proficient with handling, in our case large, b
 
 ## Time frame 
 I will be following the deadlines available in our student manual.
+
+My workflow will follow the pipeline presented below
+
+
+
 
 I will be starting with the genome assembly as it has the longest estimated time. After I have evaluated the assembly, I will start with the transcriptome assembly. When both assemblies are controlled/evaluated, I will start with the annotation. Since the student manual is missing an estimated time for running BRAKER, I will guess that it will take around 1 hour to complete (based on the estimated time for the other annotation softwares). Then I will move on to the differential expression analyses (HTseq and Deseq2). 
 
