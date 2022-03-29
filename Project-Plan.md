@@ -44,6 +44,8 @@ I will be following the deadlines available in our student manual.
 
 I will be starting with the genome assembly as it has the longest estimated time. After I have evaluated the assembly, I will start with the transcriptome assembly. When both assemblies are controlled/evaluated, I will start with the annotation. Since the student manual is missing an estimated time for running BRAKER, I will guess that it will take around 1 hour to complete (based on the estimated time for the other annotation softwares). Then I will move on to the differential expression analyses (HTseq and Deseq2). 
 
+I will plan so that longer analyses (e.g. the first genome assembly) will take place during the weekend and/or during nights, so that "dead" time is reduced. If that is not possible, I will work on the project in other forms, such as preparing for the next job I will send/analyses I will perform or writing and editing the wiki-pages. 
+
 ## Samples
 ### Genome Assembly
 The samples used for the genomic analysis are DNA sequences from the fruit stalk of the Musang King cultivar of *D.zibethinus*. 
