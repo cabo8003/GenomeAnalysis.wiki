@@ -5,7 +5,7 @@ My aim with the project is to get proficient with handling, in our case large, b
 
 ## Analyses to perform
 
-###  Genome Assembly
+**Genome Assembly**
 |Analysis|Type|Software|Input format|Output format|Running time *(hr:min:sec)*|Cores|
 |---|---|---|---|---|---|---|
 |DNA assembly|PacBio|Canu|Fasta & FastQ|Fasta & FastQ|17:00:00|4|
