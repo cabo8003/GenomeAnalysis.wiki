@@ -50,11 +50,13 @@ The samples used for the genomic analysis are DNA sequences from the fruit stalk
 ### Transcriptome Assembly
 The samples used for the transcriptome analysis are RNA sequences from the stem, root and leaf of the Monthong and Puang Manee cultivar of *D.zibethinus*.
 ## Data
+The data is stored and available to us in a project folder in Uppmax. Soft links will be created the raw data and stored in my own personal folder "raw_data". This folder is divided into three folders; pacbio_dna, transcriptome_rna and illumina_dna. Trimmed and untrimmed illumina reads are stored seperately in the transcriptome_rna folder. 
 ### Genomic Data
 DNA-seq - Illumina reads
 DNA-seq - PacBio reads
 ### Transcriptomic Data
 RNA-seq - Illumina reads (untrimmed)
 RNA-seq - Illumina reads (trimmed)
+
 
 
