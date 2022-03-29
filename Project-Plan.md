@@ -40,6 +40,7 @@ I will be following the deadlines available in our student manual.
 My workflow will follow the pipeline presented below
 
 
+![image](https://user-images.githubusercontent.com/98014460/160622515-6e2134d4-88e3-4105-aa7c-3e79da7b6d62.png)
 
 
 I will be starting with the genome assembly as it has the longest estimated time. After I have evaluated the assembly, I will start with the transcriptome assembly. When both assemblies are controlled/evaluated, I will start with the annotation. Since the student manual is missing an estimated time for running BRAKER, I will guess that it will take around 1 hour to complete (based on the estimated time for the other annotation softwares). Then I will move on to the differential expression analyses (HTseq and Deseq2). 
