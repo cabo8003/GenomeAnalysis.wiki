@@ -5,4 +5,4 @@ For the *de novo* genome assembly, the system *Canu* will be used. Canu speciali
 
 To run Canu, the parameter *genomesize* was set to 26.5 Mbp after finding the genome size of scaffold 6 in NCBI. *PacBio-raw* will also be specified as our PacBio data has not been pre-processed. The outputs will be saved in the *Analysis* folder. 
 
-The run took 12:16:20 (hrs:min:sec) and the bash script used can be found under code/
+The run took 12:16:20 (hrs:min:sec) and the bash script used can be found under code/genome_assembly/canu_assembly.sh
