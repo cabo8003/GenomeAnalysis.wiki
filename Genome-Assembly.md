@@ -30,3 +30,4 @@ Indexing: <br />
 ```samtools index bwa_alignment_sorted.bam``` <br />
 
 # Assembly improvement - Pilon
+After the format convertion of the bwa alignment, using SAMTools, have been done, the PacBio assembly can be improved! For this we use Pilon. 
