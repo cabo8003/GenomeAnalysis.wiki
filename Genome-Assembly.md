@@ -17,4 +17,7 @@ Now the indexed PacBio assembly will be aligned using "bwa mem", code can be fou
 
 No additional parameters were set for the bwa alignment. 
 
-
+# Format convertion - SAMTOOLS
+Before improving the genome assembly, the aligned **.sam** file must be converted to a **.bam** file in order for pilon to be able to process it. This is done with **SAMTools**, using the line of code below:
+samtools view -S -b 
+With the **view** parameter we can convert the **.sam** file to a **.bam** file. The option **-P** specifies that the input file will be in the **.sam** format and 
