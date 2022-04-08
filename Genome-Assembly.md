@@ -28,3 +28,5 @@ Sorting:<br />
 ```samtools sort bwa_alignment.bam -o bwa_alignment_sorted.bam``` <br />
 Indexing: <br />
 ```samtools index bwa_alignment_sorted.bam``` <br />
+
+# Assembly improvement - Pilon
