@@ -22,3 +22,9 @@ Before improving the genome assembly, the aligned *.sam* file must be converted 
 *samtools view -S -b bwa_alignment.sam > bwa_alignment.bam*
 
 With the *view* parameter we can convert the *.sam* file to a *.bam* file. The option *-S* specifies that the input file will be in the *.sam* format and the option *-b* specifies that the output will be in *.bam* format. 
+
+We also have to sort and index the *.bam* file before running *Pilon*:
+**Sorting:**
+*samtools sort bwa_alignment.bam -o bwa_alignment_sorted.bam*
+**Indexing:**
+*samtools index bwa_alignment_sorted.bam *
