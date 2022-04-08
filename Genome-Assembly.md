@@ -32,4 +32,4 @@ Indexing: <br />
 
 # Assembly improvement - Pilon
 After the format convertion of the bwa alignment, using SAMTools, the PacBio assembly can be improved! For this we use Pilon.
-Pilon takes the indexed *.bam* file and the PacBio assembly as input files. 
+Pilon takes the indexed *.bam* file and the PacBio assembly as input files. I also use the parameters ```--threads 2``` (which specifies the number of cores/threads that should be used) & ```--diploid``` (because the durian fruit is diploid)
