@@ -16,6 +16,7 @@ Now the indexed PacBio assembly will be aligned using "bwa mem", code can be fou
 *GenomeAnalysis/code/genome_assembly/bwa_alignment.sh*
 
 No additional parameters were set for the bwa alignment. 
+The alignment took 43 min & 42 sec and used 2 cores. 
 
 # Format convertion - SAMTools
 Before improving the genome assembly, the aligned *.sam* file must be converted to a *.bam* file in order for pilon to be able to process it. This is done with *SAMTools*, using the line of code below:<br />
@@ -30,4 +31,5 @@ Indexing: <br />
 ```samtools index bwa_alignment_sorted.bam``` <br />
 
 # Assembly improvement - Pilon
-After the format convertion of the bwa alignment, using SAMTools, have been done, the PacBio assembly can be improved! For this we use Pilon. 
+After the format convertion of the bwa alignment, using SAMTools, the PacBio assembly can be improved! For this we use Pilon.
+Pilon takes the indexed *.bam* file and the PacBio assembly as input files. 
