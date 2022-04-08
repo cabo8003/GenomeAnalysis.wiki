@@ -26,5 +26,5 @@ With the *view* parameter we can convert the *.sam* file to a *.bam* file. The o
 We also have to sort and index the *.bam* file before running *Pilon*:
 **Sorting:**
 ```samtools sort bwa_alignment.bam -o bwa_alignment_sorted.bam```
-**Indexing:**__
+**Indexing:__**
 ```samtools index bwa_alignment_sorted.bam```
