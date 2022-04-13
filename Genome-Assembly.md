@@ -32,8 +32,9 @@ Indexing: <br />
 
 # Assembly improvement - Pilon
 After the format convertion of the bwa alignment, using SAMTools, the PacBio assembly can be improved! For this we use Pilon.
-Pilon takes the indexed *.bam* file and the PacBio assembly as input files. I also use the parameters ```--threads 2``` (which specifies the number of cores/threads that should be used) & ```--diploid``` (because the durian fruit is diploid)
+Pilon takes the indexed *.bam* file and the PacBio assembly as input files. I also use the parameters ```--threads 2``` (which specifies the number of cores/threads that should be used) & ```--diploid``` (because the durian fruit is diploid).
+The assembly improvement took 42 min and 17 sec on 2 cores. 
 
 
 # Assembly evaluation - Quast
-The improved assembly 
+So for the final step of the genome assembly, the assembly is evaluated using Quast. There are multiple ways of running Quast, but I chose to run Quast's web application 
