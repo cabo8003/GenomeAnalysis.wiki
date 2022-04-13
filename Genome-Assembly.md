@@ -41,4 +41,8 @@ So for the final step of the genome assembly, the assembly is evaluated using Qu
 
 The results were downloaded and the full report can be found [here](http://cab.cc.spbu.ru/quast/reports/13_Apr_2022_09:00:03_907860_pacbio-assembly-evaluation/report.html)
 
-![](file:///C:/Users/calle/AppData/Local/Temp/Temp1_quast_report_13_Apr_2022_09_00_03_907860_pacbio-assembly-evaluation.zip/full_output/basic_stats/cumulative_plot.pdf)
+<img width="408" alt="image" src="https://user-images.githubusercontent.com/98014460/163143163-1220c892-729f-42d4-b2d6-9680b9fa1172.png">
+*Figure 1.*
+<img width="404" alt="image" src="https://user-images.githubusercontent.com/98014460/163143368-fb6e06ff-0568-4b49-b87b-7166503b80e9.png">
+*Figure 2.*
+
