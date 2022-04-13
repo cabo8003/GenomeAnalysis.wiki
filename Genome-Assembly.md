@@ -39,7 +39,7 @@ The assembly improvement took 42 min and 17 sec on 2 cores.
 # Assembly evaluation - Quast
 So for the final step of the genome assembly, the assembly is evaluated using Quast. There are multiple ways of running Quast, but I chose to run [Quast's web application](http://cab.cc.spbu.ru/quast/) without a reference genome. 
 
-The results were downloaded and the full report can be found [here](http://cab.cc.spbu.ru/quast/reports/13_Apr_2022_09:00:03_907860_pacbio-assembly-evaluation/report.html)
+The full report can be found [here](http://cab.cc.spbu.ru/quast/reports/13_Apr_2022_09:00:03_907860_pacbio-assembly-evaluation/report.html)
 
 <img width="408" alt="image" src="https://user-images.githubusercontent.com/98014460/163143163-1220c892-729f-42d4-b2d6-9680b9fa1172.png"> <br />
 <img width="404" alt="image" src="https://user-images.githubusercontent.com/98014460/163143368-fb6e06ff-0568-4b49-b87b-7166503b80e9.png">
