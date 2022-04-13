@@ -9,3 +9,4 @@ To run FastQC on the untrimmed data I loaded the module ```Bioinfo-tools``` and 
 The output was copied to my local computer and viewed in the browser.<br />
 ![image](https://user-images.githubusercontent.com/98014460/163153040-6e571e3d-387e-472c-9169-f938625a97e8.png)
 <br />
+
