@@ -1,0 +1,1 @@
+This page will describe the workflow and explain the analyses used to perform the genome assembly. The softwares used and their estimated running time is available in the project plan.
