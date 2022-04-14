@@ -17,5 +17,7 @@ Trimmomatic was run on 2 cores and took 1 min and 38 sec.
 
 # Quality check - FastQC
 After the trimming, the quality of the trimmed data is checked again, using FastQC. The result from FastQC is compared to the first quality check done on the untrimmed illumina data to see if any improvement in the reads. FastQC is loaded as desrcibed in the first quality check header of this page. The line of code used will also be the same except for the input used. 
-![image](https://user-images.githubusercontent.com/98014460/163322657-a2bac0d2-0f4d-4fd6-a151-21db814181d5.png)
+![image](https://user-images.githubusercontent.com/98014460/163322657-a2bac0d2-0f4d-4fd6-a151-21db814181d5.png) <br />
+
+Based on the FastWC results we can see that the mean quality of the reads are generally higher after the trimming. 
 
