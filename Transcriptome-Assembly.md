@@ -22,4 +22,4 @@ After the trimming, the quality of the trimmed data is checked again, using Fast
 Based on the FastWC results we can see that the mean quality of the reads are generally higher after the trimming. 
 
 # Alignment - STAR
-
+To align the trimmed illumina RNA reads we will use the genome assembly as a reference genome. But before aligning the reads, the reference genome has to be indexed. The indexing and the aligning will be run in 2 seperate scripts. 
