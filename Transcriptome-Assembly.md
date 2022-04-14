@@ -16,6 +16,5 @@ To trim the untrimmed illumina reads, I have chosen to work with Trimmomatic. Tr
 Trimmomatic was run on 2 cores and took 1 min and 38 sec.
 
 #Quality check - FastQC
-After the trimming, the quality of the trimmed data is checked again, using FastQC. The result from FastQC is compared to the first quality check done on the untrimmed illumina data to see if any improvement in the reads. 
-
+After the trimming, the quality of the trimmed data is checked again, using FastQC. The result from FastQC is compared to the first quality check done on the untrimmed illumina data to see if any improvement in the reads. FastQC is loaded as desrcibed in the first quality check header of this page. The line of code used will also be the same except for the input used. 
 
