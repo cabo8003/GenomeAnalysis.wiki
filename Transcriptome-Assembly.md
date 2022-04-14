@@ -21,3 +21,5 @@ After the trimming, the quality of the trimmed data is checked again, using Fast
 
 Based on the FastWC results we can see that the mean quality of the reads are generally higher after the trimming. 
 
+# Alignment - STAR
+
