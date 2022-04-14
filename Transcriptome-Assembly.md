@@ -10,11 +10,11 @@ The output was copied to my local computer and viewed in the browser.<br />
 ![image](https://user-images.githubusercontent.com/98014460/163153040-6e571e3d-387e-472c-9169-f938625a97e8.png)
 <br />
 
-#Trimming - Trimmomatic
+# Trimming - Trimmomatic
 To trim the untrimmed illumina reads, I have chosen to work with Trimmomatic. Trimmomatic allows the user to input forward and reverse illumins reads (by specifying "PE" in the line of code). The input will be the reverse and forward untrimmed illumina reads and 4 output files will be generated. I used the default parameters for trimmomatic (LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36). These parameters tells the script to remove low quality bases (bases with a quality of less than 3) from the end (Trailing) and the beginning (Leading). Trimmomatic will also perform a sliding window (Slidingwindow) approach where the window size is 4 and the average required quality should be 15. The Minlen parameter will remove all reads shorter than 36.
 
 Trimmomatic was run on 2 cores and took 1 min and 38 sec.
 
-#Quality check - FastQC
+# Quality check - FastQC
 After the trimming, the quality of the trimmed data is checked again, using FastQC. The result from FastQC is compared to the first quality check done on the untrimmed illumina data to see if any improvement in the reads. FastQC is loaded as desrcibed in the first quality check header of this page. The line of code used will also be the same except for the input used. 
 
