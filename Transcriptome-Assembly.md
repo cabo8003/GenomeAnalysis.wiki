@@ -24,4 +24,4 @@ Based on the FastWC results we can see that the mean quality of the reads are ge
 # Alignment - STAR
 To align the trimmed illumina RNA reads we will use the genome assembly as a reference genome. But before aligning the reads, the reference genome has to be indexed. The indexing and the aligning will be run in 2 seperate scripts, but both of them will utilize STAR. For the indexing, the default parameters were used.  
 The indexing job took 52 seconds to complete.
-
+Now we will align the indexed reference genome with the 9 forward and reverse trimmed illumina RNA reads. 
