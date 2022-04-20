@@ -26,4 +26,4 @@ To align the trimmed illumina RNA reads we will use the genome assembly as a ref
 The indexing job took 52 seconds to complete.
 Now we will align the indexed reference genome with the 9 forward and reverse trimmed illumina RNA reads. Default parameters are used for STAR aligning, however, since the default parameters are optimized for mammalian genomes, some parameters may have to be altered if the output is not sufficient. 
 
-STAR was run on 8 cores and took 
+STAR was run on 8 cores and took 5 min and 33 sec.
