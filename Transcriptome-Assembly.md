@@ -33,7 +33,9 @@ After all the illumina RNA reads are assembled, it is time to assemble them with
 ```samtools view -S -b file.sam > file.bam``` <br />
 I then merged all the newly converted .bam files using ```samtools merge```. After merging the files, the merged .bam files are sorted, again using samtools (script can be found in the folder "code", here on github). 
 
-Now that our .bam file is ready, it is time to run Trinity. To assemble the illumina RNA reads, I am using the assembled genome from this project as a reference genome. 
+Now that our .bam file is ready, it is time to run Trinity. I am using these parameters ```--max_memory 30G --genome_guided_max_intron 10000 --CPU 4``` along with the ```--genome_guided_bam``` option so that the reads are assembled against our genome assembly, as a reference genome. The parameter values for ```max_memory``` and ```genome_guided_max_intron``` may come to change. 
+
+Trinity was run on 4 cores and took 
 
  
 
