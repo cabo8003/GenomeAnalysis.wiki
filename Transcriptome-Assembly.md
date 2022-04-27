@@ -31,7 +31,7 @@ STAR was run on 8 cores and took 5 min and 33 sec. The output was 9 .sam files.
 #Assembly - Trinity
 After all the illumina RNA reads are assembled, it is time to assemble them with ```Trinity```. In order to run trinity we have to first convert the .sam files into .bam files, then merge and sort the bam files using ```Samtools```. The conversion between .sam and .bam is done in the same way as for the genome assembly, using this line of code: <br />
 ```samtools view -S -b file.sam > file.bam``` <br />
-I then merged all the newly converted .bam files using ```samtools merge merged_STAR_output.bam *.bam```. After merging the files, the merged .bam files are sorted, again using samtools: ```samtools sort merged_STAR_output.bam -o sorted_merged_STAR_output.bam ``` 
+I then merged all the newly converted .bam files using ```samtools merge```. After merging the files, the merged .bam files are sorted, again using samtools (script can be found in the folder "code", here on github). 
 
  
 
