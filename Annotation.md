@@ -1,1 +1,2 @@
 # Annotation - BRAKER
+To annotate the genome I am using ```BRAKER```. As input, I am using the pilon corrected genome assembly .fasta file and the STAR aligned .bam files. I am not using any additional paramters for the run, as I do not find them suiting for my run.  
