@@ -35,7 +35,6 @@ I then merged all the newly converted .bam files using ```samtools merge```. Aft
 
 Now that our .bam file is ready, it is time to run Trinity. I am using these parameters ```--max_memory 30G --genome_guided_max_intron 10000 --CPU 4``` along with the ```--genome_guided_bam``` option so that the reads are assembled against our genome assembly, as a reference genome. The parameter values for ```max_memory``` and ```genome_guided_max_intron``` may come to change. 
 
-Trinity was run on 4 cores and took 
-
+Trinity was run on 4 cores, however, it was not able to run. Therefore, for now, this part of the project is put on hold and the Annotation will be started. Since the annotation does not require a assembled transcriptome (only the RNA illumina reads), this process can be scipped for now.
  
 
