@@ -1,4 +1,4 @@
 # Masking - RepeatMasker
 To annotate the genome I am using ```BRAKER```. Before running Braker, the assembled genomes repeats have to be masked. For this, I am using RepeatMasker. RepeatMasker was run on 4 cores and took 55 minutes. When running RepeatMasker, a species have to be chosen in order for the program to know what repeats to look for. However, no such information is available for the Durian fruit. Therefore I ran the program using "cotton" as the source species, since it is closely related to the durian fruit. 
 # Annotation - BRAKER
- As input, I am using the masked pilon corrected genome assembly .fasta file and the STAR aligned .bam files.  
+ As input, I am using the masked pilon corrected genome assembly .fasta file and the STAR aligned .bam files. BRAKER was run on 4 cores and took 2 hours 19 min 41 sec. 
