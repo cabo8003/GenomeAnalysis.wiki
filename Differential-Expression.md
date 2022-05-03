@@ -1,2 +1,2 @@
 # Count features - HTSeq
-Now that we have generated our annotation, it is time to count the number of genes mapped against the annotated genes. 
+Now that we have generated our annotation, it is time to count the number of genes mapped against the annotated genes. To run HTSeq, two types of input files are needed. The first one is the .gff file outputed from BRAKER, and the second is sorted alignment files in either .bam or .sam format. Becuase my output from STAR was in .bam format, I will indicate that the input files are in that format. But before running the script, the .bam alignment files must be sorted. 
