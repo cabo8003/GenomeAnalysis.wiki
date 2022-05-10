@@ -3,3 +3,5 @@ Now that we have generated our annotation, it is time to count the number of gen
 
 There are a number of different paramters and flags available when running HTSeq. The ones I found necessary to use where these ```-f bam -t CDS -r pos -i ID```. This indicates that the input files are in .bam format, that the features I am interested in are coding sequences, the attribute I am looking for, and lastly that the sorted reads are sorted by position. It turned out that I also had to index the sorted .bam files before running HTSeq. Indexing was done with ```SAMtools``` using the same syntax as before ```samtools index sorted_file.bam```. I ran HTseq-count with the indexed .bam files and the .gff3 file from BRAKER. 
 I ran HTseq-count on 4 cores and it took 51 min and 26 sec. I had to re-run HTseq-count a couple of times due to an error of the annotation file. This was due to HTseq-count not being able to read the first row of my previous .gtf and .gff files used as input. This error was solved by rerunning BRAKER with the -gff3 flag. 
+
+# 
