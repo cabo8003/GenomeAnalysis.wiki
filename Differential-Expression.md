@@ -12,3 +12,7 @@ All the code written will be written in R, following [Deseq2 manual instructions
 I will start by comparing the different plant organs (aril, stem, root & aril) within the same cultivate (Musang King).
 
 ### PCA - Principal Component Analysis
+![PCA_plant_organs](https://user-images.githubusercontent.com/98014460/167655980-aa47d9a8-09a9-4f7a-8d49-b16af9b7c803.png)
+
+### HeatMap
+![HM_plant_organs](https://user-images.githubusercontent.com/98014460/167656062-826d6986-da9d-44ee-921d-1b3446634573.png)
