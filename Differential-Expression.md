@@ -17,10 +17,11 @@ I will start by comparing the different plant organs (aril, stem, root & aril) w
 ### HeatMap
 ![HM_plant_organs](https://user-images.githubusercontent.com/98014460/167656062-826d6986-da9d-44ee-921d-1b3446634573.png)
 
-## Cultivates
+## Cultivars
 Now I will compare the same plant organ (aril) between two cultivates (Musang King & Monthong)
 
 ### PCA - Principal Component Analysis
+![PCA_cultivars](https://user-images.githubusercontent.com/98014460/167658663-4e0b84d3-9b41-48e0-9a6b-7774aed8a30b.png)
 
 ### Heatmap
- 
+![HM_cultivars](https://user-images.githubusercontent.com/98014460/167658724-c5fb0a5b-30fa-437b-bddb-1a503abf1ecb.png)
