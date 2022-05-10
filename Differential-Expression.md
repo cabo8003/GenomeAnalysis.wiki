@@ -8,3 +8,7 @@ I ran HTseq-count on 4 cores and it took 51 min and 26 sec. I had to re-run HTse
 The last step for the expression analysis is the actual analysis. For this I am using Deseq2, which is a package available in R. I have chosen to do two different expression analyses. One where I compare the gene expression of different plant organs within the same cultivate (Musang King), and one where the same plant organ (Aril) is compared between two cultivates (Musang King & Monthong). For both analyses, I will do a principal component analysis (PCA) and a heatmap (both according to the instructions available in the Deseq2 manual). The PCA will show me if/how expression differentiates between the groups (plant organs / cultivate). The heatmap will show me if/how the expression level of genes (up/down-regulated) between the groups. 
 All the code written will be written in R, following [Deseq2 manual instructions](https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf).
 
+## Plant organs
+I will start by comparing the different plant organs (aril, stem, root & aril) within the same cultivate (Musang King).
+
+### PCA - Principal Component Analysis
