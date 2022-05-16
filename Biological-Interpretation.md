@@ -6,7 +6,7 @@ The ten most varying genes, their regulation and name are presentd in table
 *Table 5. 10 most varying genes and their protein names. Color indicates up (red)- and down (blue)-regulation of the genes in the aril.* <br />
 <img width="463" alt="image" src="https://user-images.githubusercontent.com/98014460/168593873-cfbb4259-5956-4fc1-8e1e-2657be621397.png"> <br />
 
-*Table 6. Proteins with fruit-specific importance. Up- and down- regulation in arils with respect to stem, root and leaf. <br />
+*Table 6. Proteins with fruit-specific importance. Up- and down- regulation in arils with respect to stem, root and leaf.* <br />
 <img width="725" alt="image" src="https://user-images.githubusercontent.com/98014460/168597238-e1f3da21-0282-49af-9169-af5277f25041.png"> <br />
 
 
