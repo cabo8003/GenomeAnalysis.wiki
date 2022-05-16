@@ -16,4 +16,5 @@ From the ten genes presented above, two genes were chosen as these have an impor
 
 
 # References
-1. Gene [Internet]. Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information; 2004 – [cited YYYY Mmm DD]. Available from: [https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=828617](https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=828617)
+1. Gene [Internet]. Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information; 2004 – [cited 2022 05 16]. Available from: [https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=828617](https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=828617) <br />
+2. Bashir, M. A., Silvestri, C., Ahmad, T., Hafiz, I. A., Abbasi, N. A., Manzoor, A., Cristofori, V., & Rugini, E. (2020). Osmotin: A Cationic Protein Leads to Improve Biotic and Abiotic Stress Tolerance in Plants. Plants (Basel, Switzerland), 9(8), 992. [https://doi.org/10.3390/plants9080992](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7464907#)
