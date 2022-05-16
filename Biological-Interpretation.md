@@ -16,4 +16,4 @@ From the ten genes presented above, two genes were chosen as these have an impor
 
 
 # References
-1. Gene [Internet]. Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information; 2004 – [cited YYYY Mmm DD]. Available from: [(https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=828617)]
+1. Gene [Internet]. Bethesda (MD): National Library of Medicine (US), National Center for Biotechnology Information; 2004 – [cited YYYY Mmm DD]. Available from: [https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=828617](https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=828617)
