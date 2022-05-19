@@ -1,4 +1,6 @@
 ### Welcome to the Wiki page for my Genome Analysis project
 Author: Carl Bogstedt
 
-# Tets
+### 0. Project Plan
+### 0. Project Plan
+### 0. Project Plan
